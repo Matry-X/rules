@@ -9,11 +9,13 @@ payload:
   - DOMAIN,ipwho.is
   - DOMAIN,myip.ms
   - DOMAIN,whoer.net
-  - DOMAIN-KEYWORD,browserleaks
-  - DOMAIN-SUFFIX,claw.cloud
+  - DOMAIN-SUFFIX,acg.rip
+  - DOMAIN-SUFFIX,live.com
   - DOMAIN-SUFFIX,larksuite.com
   - DOMAIN-SUFFIX,gitpod.io
-  - DOMAIN-SUFFIX,acg.rip
+  - DOMAIN-SUFFIX,rsshub.app
   - DOMAIN-SUFFIX,worldsbk.com
+  - DOMAIN-KEYWORD,browserleaks
   - DOMAIN-KEYWORD,seeck
   - DOMAIN-KEYWORD,hugginggace
+  - DOMAIN-KEYWORD,zotero
