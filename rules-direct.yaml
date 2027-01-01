@@ -9,6 +9,7 @@ payload:
   - DOMAIN,www.inpin.fun
   - DOMAIN,z2pyw.com
   - DOMAIN-SUFFIX,aivencloud.com
+  - DOMAIN-SUFFIX,aryx.top
   - DOMAIN-SUFFIX,miaogongzi.net
   - DOMAIN-SUFFIX,qoddi.com
   - DOMAIN-SUFFIX,upstash.io
@@ -27,6 +28,8 @@ payload:
   - DOMAIN-KEYWORD,bambulab
   - DOMAIN-KEYWORD,chatopens
   - DOMAIN-KEYWORD,chmlfrp
+  - DOMAIN-KEYWORD,lizhenke
+  - DOMAIN-KEYWORD,mofchen
   - DOMAIN-KEYWORD,namesilo
   - DOMAIN-KEYWORD,siliconflow
   - DOMAIN-KEYWORD,heibaidiao
